@@ -1,0 +1,32 @@
+oem_brand,oem_series,worldpo_series,category,cross_reference_url
+Samtec,ASPM,WASPM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,ASPF,WASPF,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,TOLC,WTOLC,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,SOLC,WSOLC,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,SEAM,WSEAM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,SEAF,WSEAF,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,ERM8,WERM8,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,ERF8,WERF8,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,FTSH,WFTSH,pin-header,https://en.worldpo.com/cross-reference/
+Samtec,LSHM,WLSHM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,SFM,WSFM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,TFM,WTFM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,TFC,WTFC,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,SFC,WSFC,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,QTE,WQTE,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,QSE,WQSE,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,QTH,WQTH,board-to-board,https://en.worldpo.com/cross-ref/series/wqth.html
+Samtec,QSH,WQSH,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,CLP,WCLP,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,FTM,WFTM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,CLM,WCLM,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,ADF6,WADF6,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,ADM6,WADM6,board-to-board,https://en.worldpo.com/cross-reference/
+Samtec,IPL,WIPL,wire-to-board power,https://en.worldpo.com/cross-reference/
+Samtec,MMSD,WMMSD,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,MMSDT,WMMSDT,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,MMSS,WMMSS,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,PMSD,WPMSD,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,PMSS,WPMSS,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,SFSDT,WSFSDT,wire harness,https://en.worldpo.com/cross-reference/
+Samtec,SFSD,WSFSD,wire harness,https://en.worldpo.com/cross-reference/
